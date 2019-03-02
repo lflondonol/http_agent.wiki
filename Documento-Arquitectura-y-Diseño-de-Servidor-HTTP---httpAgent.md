@@ -24,6 +24,11 @@ Luis Fernando Londoño Londoño <br/>
 
 <H3> 5.2. Diagrama de Secuencia </H3>
 
-<H2> 4. VISTA DE DESPLIEGUE </H2>
+<H2> 6. VISTA DE DESPLIEGUE </H2>
+
+<H2> 7. CONCLUSIONES Y APRENDIZAJE </H2>
+
+<H2> 8. REFERENCIAS BIBLIOGRÁFICAS </H2>
+
 
 
