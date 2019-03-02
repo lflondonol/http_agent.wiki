@@ -1,8 +1,10 @@
 <div align="center">
-<H1> Arquitectura y Diseño de Servidor HTTP AGENT </H1>
-John Faber Florez Vasco <br/>
-Luisa Fernanda Restrepo Gutierrez <br/>
-Luis Fernando Londoño Londoño <br/> 
+<H1> Arquitectura, Diseño y Construcción Servidor http <br>
+HTTP AGENT </H1>
+UNIVERSIDAD EAFIT - 2019<br> 
+John Faber Florez Vasco <br>
+Luisa Fernanda Restrepo Gutierrez <br>
+Luis Fernando Londoño Londoño <br> 
 ---------------------------------------------------------------------------------------------------------------
 </div>
 
