@@ -12,11 +12,11 @@ Luis Fernando Londoño Londoño <br>
 El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en en desarrolla un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
 
 <H2> 2. REQUISITOS </H2>
-1. Recibir peticiones: el servidor recibirá las peticiones enviadas por el web browser y las redireccionará al componente responsable.
-2. Validar peticiones: el servidor tendrá la capacidad de validar las peticiones a través de un conjunto de archivos que funcionarán como certificadores.
-3. Procesar peticiones: servidor sacará la información necesaria del request y buscará el recurso requerido de las peticiones válidas.
-4. Almacenar trazabilidad: el servidor almacenará la trazabilidad de las peticiones.
-Responder peticiones: servidor responderá a las peticiones según el resultado de la validación y procesamiento de este.
+### 1. Recibir peticiones: el servidor recibirá las peticiones enviadas por el web browser y las redireccionará al componente responsable.
+### 2. Validar peticiones: el servidor tendrá la capacidad de validar las peticiones a través de un conjunto de archivos que funcionarán como certificadores.
+### 3. Procesar peticiones: servidor sacará la información necesaria del request y buscará el recurso requerido de las peticiones válidas.
+### 4. Almacenar trazabilidad: el servidor almacenará la trazabilidad de las peticiones.
+### 5. Responder peticiones: servidor responderá a las peticiones según el resultado de la validación y procesamiento de este.
 
 <H2> 3. RESTRICCIONES </H2>
 
