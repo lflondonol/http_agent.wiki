@@ -26,8 +26,13 @@ Recuerde que el servidor se compone de unos certificadores que contienen las rut
 
 ![screenshot_2](https://user-images.githubusercontent.com/5085987/53843691-53207080-3f71-11e9-8f76-078c17f2b0c7.png)
 
+Los certificadores se encuentran dentro de la carpeta Certifiers dentro del paquete Repository. Allí puede editar, adicionar y eliminar certificadores y/o rutas.
+
 ### Usando Postman
-- 
+El objetivo con las pruebas con postman es verificar si todas las peticiones válidas devuelven un 200 y las peticiones inválidas un 404, para esto debe realizar los siguientes pasos: 
+- Instale postman y descargue el proyecto de pruebas que se encuentra en el proyecto.
+- Importe el archivo en postman.
+- Ejecute las pruebas.
 
 # SOPORTE
 En caso de tener dudas nos pueden dejar un comentario.
