@@ -11,7 +11,7 @@ Luis Fernando Londoño Londoño <br>
 <H2> 1. INTRODUCCIÓN </H2>
 El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en en desarrolla un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
 
-En este documento estamos realizando una especificación detallada de la implementación, realizando una lista específica de requisitos a cumplir, mostrando la arquitectura en diferentes vistas, así como el diseño representado en diagrama de clases y de secuencia. Final mente mostramos un diagrama de como desplegamos el servidor, para finalizar con unas conclusiones y aprendizajes de esta práctica.
+En este documento estamos realizando una especificación detallada de la implementación, realizando una lista específica de requisitos a cumplir, mostrando la arquitectura en diferentes vistas, así como el diseño representado en diagrama de clases y de secuencia. Finalmente mostramos un diagrama de como desplegamos el servidor, para finalizar con unas conclusiones y aprendizajes de esta práctica.
 
 <H2> 2. REQUISITOS </H2>
 
@@ -36,11 +36,11 @@ implementación que tiene a cargo.
 
 <H2> 4. VISTA DE ARQUITECTURA </H2>
 <H3> 4.1. Bases del Diseño Arquitectónico </H3>
-Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, partimos de varios cocneptos para el desarrollo de este servidor, empleamos los conceptos y nos pusimos como reto lograr su implementación:
+Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, partimos de varios conceptos para el desarrollo de este servidor, empleamos los conceptos y nos pusimos como reto lograr su implementación:
 
 1. Una estructura basada en el concepto de arquitectura para agentes  BDI (Belief, Desired, Intentions), cada uno de estos elementos agrupa de forma específica estructuras y comportamientos propios, buscamos con esto separación de responsabilidades y seguir el principio de bajo acoplamiento y alta cohesión. 
 
-2. Validaciones basada en paquetes, como una manera que el servidor no solo tuviera capacidad de responder a las operaciones propias de un servidor http, si no que ademas se pudiera dar un manejo de asegurar peticiones confiables a partir del conceptos de minería de paquetes de datos para garantizar su fidelidad.
+2. Validaciones basada en paquetes, como una manera que el servidor no solo tuviera capacidad de responder a las operaciones propias de un servidor http, si no que además se pudiera dar un manejo de asegurar peticiones confiables a partir del conceptos de minería de paquetes de datos para garantizar su fidelidad.
 
 3. Manejo de colas en la atención de las peticiones con el fin de buscar una mejor respuesta a las peticiones http, se planteo el diseño de un servidor de colas básico para lo cual se debieron hacer pruebas de concepto que permitieran una integración adecuada. 
 
@@ -60,7 +60,7 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 * La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías
 
-* No usar servicios externos ara el manejo de las colas, esto a partir de pruebas de concepto realizadas.
+* No usar servicios externos para el manejo de las colas, esto a partir de pruebas de concepto realizadas.
 
 <H3> 5.2. Diagrama de Clases </H3>
 
