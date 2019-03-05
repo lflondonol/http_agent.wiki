@@ -20,7 +20,7 @@ El objetivo de esta práctica consiste en la implementación de un servidor http
 ### Usando el navegador
 Para realizar una solicitud mediante el navegador utilice la ruta inicial localhost:8097/ y el recurso que desee buscar, por ejemplo: localhost:8097/index.html. 
 
-
+![screenshot_1](https://user-images.githubusercontent.com/5085987/53843539-c4abef00-3f70-11e9-981d-bc542c4f15a7.png)
 
 Recuerde que el servidor se compone de unos certificadores que contienen las rutas válidas, por esto, si ingresa una ruta que no se encuentre en uno de estos certificadores la solicitud será rechazada y no se procesará.
 
