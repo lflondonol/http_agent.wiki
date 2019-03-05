@@ -17,7 +17,7 @@ El objetivo de esta práctica consiste en la implementación de un servidor http
 > Servidor activo. Se escucha la conexión por el puerto 8099.
 
 ## 2. Solicitud Http Request
-### Usando el navegador
+### 2.1 Usando el navegador
 Para realizar una solicitud mediante el navegador utilice la ruta inicial localhost:8099/ y el recurso que desee buscar, por ejemplo: localhost:8099/index.html, como se puede ver en la siguiente imagen se obtiene una respuesta del servidor.
 
 ![screenshot_1](https://user-images.githubusercontent.com/5085987/53843539-c4abef00-3f70-11e9-981d-bc542c4f15a7.png)
@@ -28,7 +28,7 @@ Recuerde que el servidor se compone de unos certificadores que contienen las rut
 
 Los certificadores se encuentran dentro de la carpeta Certifiers dentro del paquete Repository. Allí puede editar, adicionar y eliminar certificadores y/o rutas.
 
-### Usando Postman
+### 2.2 Usando Postman
 El objetivo con las pruebas con postman es verificar si todas las peticiones válidas devuelven un 200 y las peticiones inválidas un 404, para esto debe realizar los siguientes pasos: 
 - Instale postman y descargue el proyecto de pruebas que se encuentra en el proyecto.
 - Importe el archivo en postman.
