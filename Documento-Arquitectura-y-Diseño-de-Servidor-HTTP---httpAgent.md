@@ -46,18 +46,48 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
 <H3> 4.2. Base tecnológica </H3>
 
+Para el desarrollo de este servidor se utilizo java nativo, no se usaron componentes que hicieran parte de ningún framework o liberías con componentes construidos por terceros.
+
 <H3> 4.3. Modelo final de la arquitectura </H3>
 
-<H2> 5. VISTA DE DISEÑO </H2>
-<H3> 5.1. Diagrama de Clases </H3>
+De la arquitectura inicial, no se realizaron modificaciones, finalmente se implementó lo propuesto.
+------- > AQUI ADIONAR GRÄFICO
 
-<H3> 5.2. Diagrama de Secuencia </H3>
+<H2> 5. VISTA DE DISEÑO </H2>
+<H3> 5.2. Decisiones de Diseño </H3>
+* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y baja cohesión, para lo cual cada componente se de la solución tiene sus propias responsabilidades.
+
+* La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías
+
+* No usar servicios externos ara el manejo de las colas, esto a partir de pruebas de concepto realizadas.
+
+<H3> 5.2. Diagrama de Clases </H3>
+
+-------------> AQUI DIAGRAMAS DE CLASES
+
+<H3> 5.3. Diagrama de Secuencia </H3>
+
+-------------> AQUI DIAGRAMAS DE SECUENCIAS
 
 <H2> 6. VISTA DE DESPLIEGUE </H2>
 
 <H2> 7. CONCLUSIONES Y APRENDIZAJE </H2>
 
+El desarrollo de este tipo de soluciones, requiere de profundizar en conocimientos que van mas halla del uso de la tecnología, implica tener muy buenas bases conceptuales y ante todo máxima capacidad para el diseño desde una perspectiva de ingeniería muy superior.
+
+Realizar pruebas de concepto son claves, aunque una prueba de concepto requiere tiempo, es necesario que se realicen para garantizar decisiones de diseño adecuadas y reconocer antes del desarrollo las restricciones incluso de conocimientos o bases sólidas conceptuales.
+
+Si bien el reto para este trabajo era de construir un manejador de colas a partir de NIO, la robuztés de esta propuesta en Java es de importante complejidad, se logró realizar el servidor pero al momento de integrarlo los resultados no permitieron hacer parte de la solución.
+
+Otra de las experiencias fue de realizar un servidor con BlockingQueue, sus restricciones y características de una cola bloqueante no permitían un manejo adecuado de las peticiones.
+
+Para esta versión, se optó por manejar una cola simple con el fin de mantener el concepto de la propuesta inicial.  
+
 <H2> 8. REFERENCIAS BIBLIOGRÁFICAS </H2>
+[1]. http://tutorials.jenkov.com/java-nio/non-blocking-server.html
+[2]. http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html
+[3]. https://tools.ietf.org/html/rfc2616#section-9.4
+
 </div>
 
 
