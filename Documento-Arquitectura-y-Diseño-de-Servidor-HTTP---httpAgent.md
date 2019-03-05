@@ -51,7 +51,8 @@ Para el desarrollo de este servidor se utilizo java nativo, no se usaron compone
 <H3> 4.3. Modelo final de la arquitectura </H3>
 
 De la arquitectura inicial, no se realizaron modificaciones, finalmente se implementó lo propuesto.
-------- > AQUI ADIONAR GRÄFICO
+
+<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http+Agent+Architecture.png" />
 
 <H2> 5. VISTA DE DISEÑO </H2>
 <H3> 5.2. Decisiones de Diseño </H3>
