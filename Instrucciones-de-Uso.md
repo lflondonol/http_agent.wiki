@@ -14,15 +14,17 @@ El objetivo de esta práctica consiste en la implementación de un servidor http
 3. Verifique que no se generen errores en este.
 4. Ejecute el proyecto.
 5. Si los anteriores pasos fueron exitosos, usted debe visualizar el siguiente mensaje en consola:
-> Servidor activo. Se escucha la conexión por el puerto 8097.
+> Servidor activo. Se escucha la conexión por el puerto 8099.
 
 ## 2. Solicitud Http Request
 ### Usando el navegador
-Para realizar una solicitud mediante el navegador utilice la ruta inicial localhost:8097/ y el recurso que desee buscar, por ejemplo: localhost:8097/index.html. 
+Para realizar una solicitud mediante el navegador utilice la ruta inicial localhost:8099/ y el recurso que desee buscar, por ejemplo: localhost:8099/index.html, como se puede ver en la siguiente imagen se obtiene una respuesta del servidor.
 
 ![screenshot_1](https://user-images.githubusercontent.com/5085987/53843539-c4abef00-3f70-11e9-981d-bc542c4f15a7.png)
 
-Recuerde que el servidor se compone de unos certificadores que contienen las rutas válidas, por esto, si ingresa una ruta que no se encuentre en uno de estos certificadores la solicitud será rechazada y no se procesará.
+Recuerde que el servidor se compone de unos certificadores que contienen las rutas válidas, por esto, si ingresa una ruta que no se encuentre en uno de estos certificadores, por ejemplo, localhost:8099/indexconbugs.html la solicitud será rechazada y no se procesará.
+
+![screenshot_2](https://user-images.githubusercontent.com/5085987/53843691-53207080-3f71-11e9-8f76-078c17f2b0c7.png)
 
 ### Usando Postman
 - 
