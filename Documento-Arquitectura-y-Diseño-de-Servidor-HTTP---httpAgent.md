@@ -27,6 +27,13 @@ En este documento estamos realizando una especificación detallada de la impleme
 
 <H2> 3. RESTRICCIONES </H2>
 
+Del planteamiento del problema, se han definido varias restricciones y condiciones que son adoptadas en la implementación del servidor http, estas restricciones se consolidan en:
+1. Un servidor http no es un framework web y en ningún momento este ejercicio consiste en desarrollar
+un framework web de prueba. 
+
+2. Implementará exclusivamente la atención de peticiones http. La labor de, por ejemplo, enrutar una petición de acuerdo al verbo HTTP y al path, o, serializar un deserializar un payload (e.g. un JSON) no hace parte del diseño e
+implementación que tiene a cargo.
+
 <H2> 4. VISTA DE ARQUITECTURA </H2>
 <H3> 4.1. Principios rectores seguidos </H3>
 
