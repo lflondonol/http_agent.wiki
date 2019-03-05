@@ -84,9 +84,9 @@ Otra de las experiencias fue de realizar un servidor con BlockingQueue, sus rest
 Para esta versión, se optó por manejar una cola simple con el fin de mantener el concepto de la propuesta inicial.  
 
 <H2> 8. REFERENCIAS BIBLIOGRÁFICAS </H2>
-[1]. http://tutorials.jenkov.com/java-nio/non-blocking-server.html
-[2]. http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html
-[3]. https://tools.ietf.org/html/rfc2616#section-9.4
+[1]. http://tutorials.jenkov.com/java-nio/non-blocking-server.html <br>
+[2]. http://tutorials.jenkov.com/java-util-concurrent/blockingqueue.html <br>
+[3]. https://tools.ietf.org/html/rfc2616#section-9.4 
 
 </div>
 
