@@ -11,6 +11,8 @@ Luis Fernando Londoño Londoño <br>
 <H2> 1. INTRODUCCIÓN </H2>
 El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en en desarrolla un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
 
+En este documento estamos realizando una especificación detallada de la implementación, realizando una lista específica de requisitos a cumplir, mostrando la arquitectura en diferentes vistas, así como el diseño representado en diagrama de clases y de secuencia. Final mente mostramos un diagrama de como desplegamos el servidor, para finalizar con unas conclusiones y aprendizajes de esta práctica.
+
 <H2> 2. REQUISITOS </H2>
 1. Recibir peticiones: el servidor recibirá las peticiones enviadas por el web browser y las redireccionará al componente responsable.
 2. Validar peticiones: el servidor tendrá la capacidad de validar las peticiones a través de un conjunto de archivos que funcionarán como certificadores.
