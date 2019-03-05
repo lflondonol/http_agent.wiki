@@ -68,8 +68,8 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H3> 5.3. Diagrama de Secuencia </H3>
 
-<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http+Agent+Architecture+-+DSecuencia1.png" />
-<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http+Agent+Architecture+-+DSecuencia1.png" />
+<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http Agent Architecture-DSecuencia1.png" />
+<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http Agent Architecture-DSecuencia2.png" />
 
 <H2> 6. VISTA DE DESPLIEGUE </H2>
 
