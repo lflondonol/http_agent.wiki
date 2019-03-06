@@ -74,6 +74,8 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H2> 6. VISTA DE DESPLIEGUE </H2>
 
+![despliegue](https://user-images.githubusercontent.com/5085987/53850902-cda9ba00-3f8a-11e9-909f-ba15ba0df5fe.png)
+
 <H2> 7. CONCLUSIONES Y APRENDIZAJE </H2>
 
 El desarrollo de este tipo de soluciones, requiere de profundizar en conocimientos que van mas halla del uso de la tecnología, implica tener muy buenas bases conceptuales y ante todo máxima capacidad para el diseño desde una perspectiva de ingeniería muy superior.
