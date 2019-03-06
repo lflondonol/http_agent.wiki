@@ -45,9 +45,13 @@ El objetivo con las pruebas con postman es verificar si todas las peticiones vá
 - Importe el archivo en postman.
 - Ejecute las pruebas.
 
-Como se puede ver en la siguiente imagen, se han corrido las pruebas en postman y estas deberían ser exitosas.
+Como se puede ver en la siguiente imagen, se han corrido las pruebas en postman y la mayoría de estas son exitosas, a excepción del uso del verbo HEAD que no logra obtener respuesta, pero al probarlo en CURL si se obtiene.
 
+Resultado Postman
 ![postman](https://user-images.githubusercontent.com/5085987/53852682-dbfad480-3f90-11e9-9c91-cb81d1a3b099.png)
+
+Resultado Curl
+![curl](https://user-images.githubusercontent.com/5085987/53853543-e5397080-3f93-11e9-8be2-598334863652.png)
 
 # SOPORTE
 En caso de tener dudas nos pueden dejar un comentario.
