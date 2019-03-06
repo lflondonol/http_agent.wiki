@@ -44,11 +44,9 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
 3. Manejo de colas en la atención de las peticiones con el fin de buscar una mejor respuesta a las peticiones http, se planteo el diseño de un servidor de colas básico para lo cual se debieron hacer pruebas de concepto que permitieran una integración adecuada. Se descataron todas aquellas soluciones o propuesta que requirieran un recurso adicional con un servidor de aplicaciones, caso JMS, también se consideró la opción de usar MQTT, igualmente se descartó ya que requería un broker como recurso. Dos opciones de implementación:
 
-** BlockingQueue: La interfaz Java BlockingQueue en el paquete java.util.concurrent representa una cola en la que se permite el manejo subprocesos y tomar instancias. Se conoce como un manejo de colas bloqueantes. Normalmente se utiliza un BlockingQueue para tener en el subproceso producir objetos, que otro subproceso consume. Vista de colas con BlockingQueue:
+* BlockingQueue: La interfaz Java BlockingQueue en el paquete java.util.concurrent representa una cola en la que se permite el manejo subprocesos y tomar instancias. Se conoce como un manejo de colas bloqueantes. Normalmente se utiliza un BlockingQueue para tener en el subproceso producir objetos, que otro subproceso consume. Vista de colas con BlockingQueue:
 
-<div align="center">
 ![blocking-queue](https://user-images.githubusercontent.com/5085987/53848974-553ffa80-3f84-11e9-91b4-e15b10261404.png)
-</div>
 
 <H3> 4.2. Base tecnológica </H3>
 
