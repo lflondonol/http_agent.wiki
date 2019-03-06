@@ -9,7 +9,7 @@ Luis Fernando Londoño Londoño <br>
 </div>
 <div align="justify">
 <H2> 1. INTRODUCCIÓN </H2>
-El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en en desarrolla un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
+El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en desarrollar un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
 
 En este documento estamos realizando una especificación detallada de la implementación, realizando una lista específica de requisitos a cumplir, mostrando la arquitectura en diferentes vistas, así como el diseño representado en diagrama de clases y de secuencia. Finalmente mostramos un diagrama de como desplegamos el servidor, para finalizar con unas conclusiones y aprendizajes de esta práctica.
 
@@ -19,26 +19,26 @@ En este documento estamos realizando una especificación detallada de la impleme
 
 2. Validar peticiones: el servidor tendrá la capacidad de validar las peticiones a través de un conjunto de archivos que funcionarán como certificadores.
 
-3. Procesar peticiones: servidor sacará la información necesaria del request y buscará el recurso requerido de las peticiones válidas.
+3. Procesar peticiones: el servidor sacará la información necesaria del request y buscará el recurso requerido de las peticiones válidas.
 
 4. Almacenar trazabilidad: el servidor almacenará la trazabilidad de las peticiones.
 
-5. Responder peticiones: servidor responderá a las peticiones según el resultado de la validación y procesamiento de este.
+5. Responder peticiones: el servidor responderá a las peticiones según el resultado de la validación y procesamiento de este.
 
 <H2> 3. RESTRICCIONES </H2>
 
 Del planteamiento del problema, se han definido varias restricciones y condiciones que son adoptadas en la implementación del servidor http, estas restricciones se consolidan en:
+
 1. Un servidor http no es un framework web y en ningún momento este ejercicio consiste en desarrollar
 un framework web de prueba. 
 
-2. Implementará exclusivamente la atención de peticiones http. La labor de, por ejemplo, enrutar una petición de acuerdo al verbo HTTP y al path, o, serializar un deserializar un payload (e.g. un JSON) no hace parte del diseño e
-implementación que tiene a cargo.
+2. Implementará exclusivamente la atención de peticiones http. La labor de, por ejemplo, enrutar una petición de acuerdo al verbo HTTP y al path, o, serializar un deserializar un payload (e.g. un JSON) no hace parte del diseño e implementación que tiene a cargo.
 
 <H2> 4. VISTA DE ARQUITECTURA </H2>
 <H3> 4.1. Bases del Diseño Arquitectónico </H3>
 Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, partimos de varios conceptos para el desarrollo de este servidor, empleamos los conceptos y nos pusimos como reto lograr su implementación:
 
-1. Una estructura basada en el concepto de arquitectura para agentes  BDI (Belief, Desired, Intentions), cada uno de estos elementos agrupa de forma específica estructuras y comportamientos propios, buscamos con esto separación de responsabilidades y seguir el principio de bajo acoplamiento y alta cohesión. 
+1. Una estructura basada en el concepto de arquitectura para agentes  BDI (Belife, Desired, Intentions), cada uno de estos elementos agrupa de forma específica estructuras y comportamientos propios, buscamos con esto la separación de responsabilidades y seguir el principio de bajo acoplamiento y alta cohesión. 
 
 2. Validaciones basada en paquetes, como una manera que el servidor no solo tuviera capacidad de responder a las operaciones propias de un servidor http, si no que además se pudiera dar un manejo de asegurar peticiones confiables a partir del conceptos de minería de paquetes de datos para garantizar su fidelidad.
 
@@ -63,10 +63,10 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 ![http agent architecture](https://user-images.githubusercontent.com/5085987/53848896-0d20d800-3f84-11e9-9ec2-4491086f606e.png)
 
 <H2> 5. VISTA DE DISEÑO </H2>
-<H3> 5.2. Decisiones de Diseño </H3>
-* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y baja cohesión, para lo cual cada componente se de la solución tiene sus propias responsabilidades.
+<H3> 5.1. Decisiones de Diseño </H3>
+* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y baja cohesión, para lo cual cada componente de la solución tiene sus propias responsabilidades.
 
-* La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías
+* La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías.
 
 * No usar servicios externos para el manejo de las colas, esto a partir de pruebas de concepto realizadas.
 
@@ -86,13 +86,13 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H2> 7. CONCLUSIONES Y APRENDIZAJE </H2>
 
-El desarrollo de este tipo de soluciones, requiere de profundizar en conocimientos que van mas halla del uso de la tecnología, implica tener muy buenas bases conceptuales y ante todo máxima capacidad para el diseño desde una perspectiva de ingeniería muy superior.
+El desarrollo de este tipo de soluciones, requiere profundizar en conocimientos que van más halla del uso de la tecnología, implica tener muy buenas bases conceptuales y ante todo máxima capacidad para el diseño desde una perspectiva de ingeniería muy superior.
 
-Realizar pruebas de concepto son claves, aunque una prueba de concepto requiere tiempo, es necesario que se realicen para garantizar decisiones de diseño adecuadas y reconocer antes del desarrollo las restricciones incluso de conocimientos o bases sólidas conceptuales.
+Realizar pruebas de concepto son claves, aunque una prueba de concepto requiere tiempo, es necesario que se realicen para garantizar decisiones de diseño adecuadas y reconocer antes del desarrollo las restricciones, incluso de conocimientos o bases sólidas conceptuales.
 
 Si bien el reto para este trabajo era de construir un manejador de colas a partir de NIO, la robuztés de esta propuesta en Java es de importante complejidad, se logró realizar el servidor pero al momento de integrarlo los resultados no permitieron hacer parte de la solución.
 
-Otra de las experiencias fue de realizar un servidor con BlockingQueue, sus restricciones y características de una cola bloqueante no permitían un manejo adecuado de las peticiones.
+Otra de las experiencias fue realizar un servidor con BlockingQueue, sus restricciones y características de una cola bloqueante no permitían un manejo adecuado de las peticiones.
 
 Para esta versión, se optó por manejar una cola simple con el fin de mantener el concepto de la propuesta inicial.  
 
