@@ -48,6 +48,10 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
 ![blocking-queue](https://user-images.githubusercontent.com/5085987/53848974-553ffa80-3f84-11e9-91b4-e15b10261404.png)
 
+* Java NIO: Non-blocking Server: Una tubería de IO sin bloqueo es una cadena de componentes que procesa IO sin bloqueo. Esto incluye tanto la lectura como la escritura de IO de forma no bloqueante.Un canal de IO no bloqueante puede usar un solo hilo para leer mensajes de múltiples transmisiones. Esto requiere que los flujos puedan cambiarse al modo de no bloqueo. Cuando está en modo no bloqueante, una secuencia puede devolver 0 o más bytes cuando intenta leer datos de ella. Los 0 bytes se devuelven si el flujo no tiene datos para leer. Los bytes de 1+ se devuelven cuando el flujo realmente tiene algunos datos para leer. El siguiente gráfico ilustra como es el funcionamiento:
+
+![non-blocking-server-4](https://user-images.githubusercontent.com/5085987/53849022-79034080-3f84-11e9-900d-860da2e5f5a3.png)
+
 <H3> 4.2. Base tecnológica </H3>
 
 Para el desarrollo de este servidor se utilizo java nativo, no se usaron componentes que hicieran parte de ningún framework o liberías con componentes construidos por terceros.
