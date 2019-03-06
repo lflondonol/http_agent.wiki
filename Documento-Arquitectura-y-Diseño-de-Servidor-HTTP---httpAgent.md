@@ -46,9 +46,9 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
  * BlockingQueue: La interfaz Java BlockingQueue en el paquete java.util.concurrent representa una cola en la que se permite el manejo subprocesos y tomar instancias. Se conoce como un manejo de colas bloqueantes. Normalmente se utiliza un BlockingQueue para tener en el subproceso producir objetos, que otro subproceso consume. Vista de colas con BlockingQueue:
 
+<div align="center">
 ![blocking-queue](https://user-images.githubusercontent.com/5085987/53848974-553ffa80-3f84-11e9-91b4-e15b10261404.png)
-
-
+</div>
 
 <H3> 4.2. Base tecnológica </H3>
 
