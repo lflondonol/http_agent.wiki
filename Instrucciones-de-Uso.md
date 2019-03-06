@@ -2,12 +2,12 @@
 <H1> Arquitectura, Diseño y Construcción Servidor http <br>
 HTTP AGENT </H1>
 <H2>INSTRUCCIONES DE USO </H2>
---------------------------------------------------------- <br>
+
 UNIVERSIDAD EAFIT - 2019<br> 
 John Faber Florez Vasco <br>
 Luisa Fernanda Restrepo Gutierrez <br>
 Luis Fernando Londoño Londoño <br> 
-
+</div>
 
 # INTRODUCCIÓN
 El objetivo de esta práctica consiste en la implementación de un servidor http desarrollado desde cero, este no consiste en en desarrolla un framework web, sino diseñar e implementar exclusivamente la atención de peticiones http.
