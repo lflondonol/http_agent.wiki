@@ -1,9 +1,8 @@
 <div align="center">
 <H1> Arquitectura, Diseño y Construcción Servidor http <br>
 HTTP AGENT </H1>
-----------------------------------------------------------
 <H2>INSTRUCCIONES DE USO </H2>
----------------------------------------------------------
+--------------------------------------------------------- <br>
 UNIVERSIDAD EAFIT - 2019<br> 
 John Faber Florez Vasco <br>
 Luisa Fernanda Restrepo Gutierrez <br>
