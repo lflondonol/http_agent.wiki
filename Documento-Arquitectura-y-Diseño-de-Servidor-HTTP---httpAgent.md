@@ -52,7 +52,7 @@ Para el desarrollo de este servidor se utilizo java nativo, no se usaron compone
 
 De la arquitectura inicial, no se realizaron modificaciones, finalmente se implementó lo propuesto.
 
-<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http+Agent+Architecture.png" />
+![http agent architecture](https://user-images.githubusercontent.com/5085987/53848896-0d20d800-3f84-11e9-9ec2-4491086f606e.png)
 
 <H2> 5. VISTA DE DISEÑO </H2>
 <H3> 5.2. Decisiones de Diseño </H3>
@@ -68,8 +68,9 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H3> 5.3. Diagrama de Secuencia </H3>
 
-<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http Agent Architecture-DSecuencia1.png" />
-<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/Http Agent Architecture-DSecuencia2.png" />
+![http agent architecture-dsecuencia1](https://user-images.githubusercontent.com/5085987/53848922-245fc580-3f84-11e9-92bd-08b344715ce8.png)
+
+![http agent architecture-dsecuencia2](https://user-images.githubusercontent.com/5085987/53848939-35103b80-3f84-11e9-9dcd-6afe8a0a33c5.png)
 
 <H2> 6. VISTA DE DESPLIEGUE </H2>
 
