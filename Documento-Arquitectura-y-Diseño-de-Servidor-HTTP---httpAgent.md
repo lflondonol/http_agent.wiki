@@ -72,7 +72,7 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H3> 5.2. Diagrama de Clases </H3>
 
--------------> AQUI DIAGRAMAS DE CLASES
+<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/classModelHttpAgebt.png" />
 
 <H3> 5.3. Diagrama de Secuencia </H3>
 
