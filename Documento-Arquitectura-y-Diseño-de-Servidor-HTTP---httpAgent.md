@@ -40,7 +40,7 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
 1. Una estructura basada en el concepto de arquitectura para agentes  BDI (Belife, Desired, Intentions), cada uno de estos elementos agrupa de forma específica estructuras y comportamientos propios, buscamos con esto la separación de responsabilidades y seguir el principio de bajo acoplamiento y alta cohesión. 
 
-2. Validaciones basada en paquetes, como una manera que el servidor no solo tuviera capacidad de responder a las operaciones propias de un servidor http, si no que además se pudiera dar un manejo de asegurar peticiones confiables a partir del conceptos de minería de paquetes de datos para garantizar su fidelidad.
+2. Validaciones de la confiabilidad de la URL, como una manera que el servidor no solo tuviera capacidad de responder a las operaciones propias de un servidor http, si no que además se pudiera dar un manejo de asegurar peticiones confiables a partir del conceptos de minería de datos para garantizar su fidelidad. Se podrían configurar directivas que permita las validaciones.
 
 3. Manejo de colas en la atención de las peticiones con el fin de buscar una mejor respuesta a las peticiones http, se planteo el diseño de un servidor de colas básico para lo cual se debieron hacer pruebas de concepto que permitieran una integración adecuada. Se descataron todas aquellas soluciones o propuesta que requirieran un recurso adicional con un servidor de aplicaciones, caso JMS, también se consideró la opción de usar MQTT, igualmente se descartó ya que requería un broker como recurso. Dos opciones de implementación:
 
