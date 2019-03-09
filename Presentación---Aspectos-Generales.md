@@ -16,3 +16,10 @@ Tres aspectos importantes fueron tomados como insumos para las decisiones de dis
 * Manejo de un servidor de colas para atender después de ser certificada la confianza de la petición.
 
 ## Decisiones de diseño
+* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y baja cohesión, para lo cual cada componente de la solución tiene sus propias responsabilidades.
+
+* La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías.
+* No usar servicios externos para el manejo de las colas, esto a partir de pruebas de concepto realizadas.
+* Un diseño orientado a que se desarrolle código limpio
+
+## Modelo de clases
