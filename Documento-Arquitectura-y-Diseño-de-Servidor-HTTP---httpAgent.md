@@ -69,7 +69,7 @@ De la arquitectura inicial, no se realizaron modificaciones, finalmente se imple
 
 <H2> 5. VISTA DE DISEÑO </H2>
 <H3> 5.1. Decisiones de Diseño </H3>
-* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y baja cohesión, para lo cual cada componente de la solución tiene sus propias responsabilidades.
+* Buscamos cumplir con los principios de una arquitectura con bajo acoplamiento y alta cohesión, para lo cual cada componente de la solución tiene sus propias responsabilidades.
 
 * La composición por encima de la herencia, solo se realizan extensiones de elementos de librerías.
 
