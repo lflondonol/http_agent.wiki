@@ -7,6 +7,7 @@ Luisa Fernanda Restrepo Gutierrez <br>
 Luis Fernando Londoño Londoño <br> 
 -------------------------------------------------------------------------------------------------<br>
 </div>
+
 ## GENERALIDADES
 A partir de unos requisitos y retricciones que el problema plantea, se ha Diseñado y construido un servidor http basados es las especificación de http 1.1.
 
