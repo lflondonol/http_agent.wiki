@@ -9,7 +9,7 @@ Luis Fernando Londoño Londoño <br>
 </div>
 
 ## GENERALIDADES
-A partir de unos requisitos y retricciones que el problema plantea, se ha Diseñado y construido un servidor http basados es las especificación de http 1.1.
+A partir de unos requisitos y retricciones que el problema plantea, se ha diseñado y construido un servidor http basados es las especificación de http 1.1.
 
 Tres aspectos importantes fueron tomados como insumos para las decisiones de diseño que se tomaron:
 * Nos basamos en el concepto de arquitectura basada en agentes (BDI) y tener una separación de responsabilidades bien determinada.
