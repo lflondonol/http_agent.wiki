@@ -52,6 +52,11 @@ Como iniciativa del equipo y queriendo producir valor añadido al desarrollo, pa
 
 ![non-blocking-server-4](https://user-images.githubusercontent.com/5085987/53849022-79034080-3f84-11e9-900d-860da2e5f5a3.png)
 
+Para los dos conceptos de colas, se realizaron pruebas de concepto e implementaciones (se deja el código como evidencia), para la integración al desarrollo final no se lograron incluir por dos razones:
+* La cola bloqueanta por sus características no  permitía que el funcionamiento del servidor http como principal reto, realizara las operaciones de forma adecuada.
+
+* El servidor NIO se implementó, un error al recibir el mensaje de los buffers no hizo posible su integración, en los diferentes forros se plantean soluciones que no dieron solución al problema.
+
 <H3> 4.2. Base tecnológica </H3>
 
 Para el desarrollo de este servidor se utilizo java nativo, no se usaron componentes que hicieran parte de ningún framework o liberías con componentes construidos por terceros.
