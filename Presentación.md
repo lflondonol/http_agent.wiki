@@ -6,6 +6,7 @@ John Faber Florez Vasco <br>
 Luisa Fernanda Restrepo Gutierrez <br>
 Luis Fernando Londoño Londoño <br> 
 -------------------------------------------------------------------------------------------------<br>
+</div>
 A partir de unos requisitos y retricciones que el problema plantea, se ha Diseñado y construido un servidor http basados es las especificación de http 1.1.
 
 Tres aspectos importantes fueron tomados como insumos para las decisiones de diseño que se tomaron:
