@@ -24,3 +24,6 @@ Tres aspectos importantes fueron tomados como insumos para las decisiones de dis
 * Un diseño orientado a que se desarrolle código limpio
 
 ## Modelo de clases
+
+<img src="https://s3.us-east-2.amazonaws.com/eafitrequisitos/classModelHttpAgentl.png" />
+
